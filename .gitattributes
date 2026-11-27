@@ -1,0 +1,2 @@
+# Keep the published script byte-for-byte as built, so its integrity hash always matches.
+client360.min.js -text
